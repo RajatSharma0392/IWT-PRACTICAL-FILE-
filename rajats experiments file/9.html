@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chitkara Student Portal</title>
+<style>
+  body { font-family: Arial, sans-serif; background: #f4f6f9; margin: 0; padding: 20px; }
+  header { background: #172554; color: white; padding: 25px; border-radius: 10px; text-align: center; }
+  header h1 { margin: 0 0 8px; }
+  header p { margin: 0; color: #cbd5e1; }
+  nav { display: flex; justify-content: center; gap: 40px; background: #1e3a8a;
+        padding: 12px; border-radius: 8px; margin: 15px 0; }
+  nav a { color: white; text-decoration: none; font-weight: bold; }
+  nav a:hover { text-decoration: underline; }
+  .layout { display: grid; grid-template-columns: 2fr 1fr; gap: 20px; align-items: start; }
+  section { background: white; padding: 20px; border-radius: 8px; margin-bottom: 20px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+  h2 { color: #172554; margin-top: 0; border-bottom: 2px solid #dbeafe; padding-bottom: 6px; }
+  .msg { padding: 12px; border-radius: 6px; border-left: 5px solid; margin: 10px 0; }
+  .info { background: #dbeafe; border-color: #1d4ed8; }
+  .warning { background: #fef3c7; border-color: #d97706; }
+  .success { background: #dcfce7; border-color: #16a34a; }
+  label { font-weight: bold; }
+  input[type="text"], input[type="email"], select, textarea {
+    width: 100%; padding: 9px; border: 1px solid #94a3b8; border-radius: 5px;
+    box-sizing: border-box; font-size: 15px; margin-top: 4px; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+  small { color: #475569; }
+  button { padding: 10px 24px; border: none; border-radius: 5px; background: #1e3a8a;
+           color: white; font-size: 15px; cursor: pointer; margin-right: 8px; }
+  button[type="reset"] { background: #64748b; }
+  footer { background: #172554; color: white; text-align: center; padding: 15px; border-radius: 10px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Chitkara Student Portal</h1>
+  <p>Rajat Sharma | Roll No. 2610990392 | iAlpha - Group 15</p>
+</header>
+<nav aria-label="Main menu">
+  <a href="#home">Home</a>
+  <a href="#notices">Notices</a>
+  <a href="#feedback">Feedback</a>
+  <a href="#contact">Contact</a>
+</nav>
+<div class="layout">
+  <main>
+    <section id="home">
+      <h2>Welcome, Rajat Sharma</h2>
+      <p>Use this portal to view notices and send your feedback to the department.</p>
+      <div class="msg info"><strong>Information:</strong> Mid-term examinations begin on 10 December.</div>
+    </section>
+    <section id="notices">
+      <h2>Notices</h2>
+      <ul>
+        <li>Library will remain open until 8 PM during exams.</li>
+        <li>Last date for fee submission: 30 November.</li>
+      </ul>
+      <div class="msg warning"><strong>Warning:</strong> A late fee will be charged after the last date.</div>
+    </section>
+    <section id="feedback">
+      <h2>Student Feedback</h2>
+      <p>Fields marked with * are required. If a field is empty or incorrect, the browser shows an error message when you click Submit.</p>
+      <form action="thanks.html" method="get">
+        <div class="row">
+          <p>
+            <label for="name">Name *</label><br>
+            <input type="text" id="name" name="name" required placeholder="Enter your full name">
+          </p>
+          <p>
+            <label for="email">E-mail *</label><br>
+            <input type="email" id="email" name="email" required placeholder="name@example.com"><br>
+            <small>We will use this only to reply to you.</small>
+          </p>
+        </div>
+        <p>
+          <label for="topic">Topic</label><br>
+          <select id="topic" name="topic">
+            <option>Academics</option>
+            <option>Library</option>
+            <option>Hostel</option>
+          </select>
+        </p>
+        <p>
+          <label for="msg">Your Feedback *</label><br>
+          <textarea id="msg" name="msg" rows="4" required minlength="10"></textarea><br>
+          <small>Minimum 10 characters.</small>
+        </p>
+        <p>
+          <button type="submit">Submit Feedback</button>
+          <button type="reset">Reset</button>
+        </p>
+      </form>
+    </section>
+  </main>
+  <aside>
+    <section>
+      <h2>Quick Links</h2>
+      <ul>
+        <li><a href="https://www.chitkara.edu.in" target="_blank">University Website</a></li>
+        <li><a href="#notices">Latest Notices</a></li>
+        <li><a href="#feedback">Give Feedback</a></li>
+      </ul>
+    </section>
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Help Desk: <a href="mailto:helpdesk@example.com">helpdesk@example.com</a></p>
+      <p>Timings: Monday to Saturday, 9 AM to 5 PM</p>
+    </section>
+  </aside>
+</div>
+<footer>
+  <p>&copy; 2026 Chitkara University | Student Portal</p>
+</footer>
+</body>
+</html>
+ 
+thanks.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feedback Submitted</title>
+<style>
+  body { font-family: Arial, sans-serif; background: #f4f6f9; margin: 0; padding: 20px; }
+  .box { max-width: 700px; margin: 60px auto; background: white; padding: 30px; text-align: center;
+         border-radius: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+  h1 { color: #172554; }
+  .success { background: #dcfce7; border-left: 5px solid #16a34a; padding: 12px; border-radius: 6px; }
+</style>
+</head>
+<body>
+<div class="box">
+  <h1>Thank You!</h1>
+  <p class="success"><strong>Success:</strong> Your feedback has been submitted.</p>
+  <p><a href="portal.html">Back to the portal</a></p>
+</div>
+</body>
+</html>

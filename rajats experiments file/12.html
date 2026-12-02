@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Profile</title>
+<style>
+  /* Element selector */
+  body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f9;
+      color: #333333;
+      margin: 0;
+      padding: 20px;
+  }
+ 
+  /* Element selector */
+  h1 {
+      background-color: #172554;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin: 0 0 20px 0;
+      border-radius: 10px;
+  }
+ 
+  /* Group selector */
+  h2, h3 { color: #172554; }
+ 
+  /* Layout */
+  .layout { display: grid; grid-template-columns: 1fr 2fr; gap: 20px; }
+ 
+  /* Class selector */
+  .profile, .demo {
+      background-color: white;
+      padding: 20px;
+      border: 2px solid lightblue;
+      border-radius: 10px;
+  }
+ 
+  /* ID selector */
+  #student-name { color: darkgreen; text-align: center; }
+ 
+  /* Combined (descendant) selector */
+  .profile p { font-size: 16px; line-height: 1.6; margin: 6px 0; }
+ 
+  /* Element + class selector */
+  img.photo {
+      display: block;
+      width: 130px;
+      height: 130px;
+      margin: 0 auto 10px auto;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid lightblue;
+  }
+ 
+  /* Attribute selectors */
+  input[type="email"] {
+      width: 100%;
+      padding: 8px;
+      background-color: lightyellow;
+      border: 1px solid #94a3b8;
+      box-sizing: border-box;
+  }
+  a[href^="https"] { color: #15803d; font-weight: bold; }
+ 
+  /* Child selector */
+  .skills > li { margin-bottom: 4px; }
+ 
+  /* Table of selectors */
+  table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+  th, td { border: 1px solid #94a3b8; padding: 6px 10px; text-align: left; font-size: 15px; }
+  th { background-color: #172554; color: white; }
+ 
+  /* Specificity demonstration */
+  .demo p { padding: 8px; margin: 8px 0; background-color: #f8fafc; }
+  p { color: blue; }                 /* element selector: lowest */
+  .highlight { color: red; }         /* class selector: higher */
+  #special { color: purple; }        /* ID selector: highest here */
+ 
+  /* Inheritance demonstration */
+  .details {
+      color: darkslategray;
+      font-family: Georgia, serif;
+      font-size: 17px;
+      border: 1px dashed #94a3b8;
+      padding: 10px 15px;
+  }
+  .details .own { color: darkorange; }   /* child overrides inherited color */
+ 
+  footer { text-align: center; margin-top: 20px; color: #475569; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Student Profile</h1>
+</header>
+<main class="layout">
+  <section class="profile">
+    <img class="photo" src="RAJAT.PNG" alt="Rajat Sharma">
+    <h2 id="student-name">Rajat Sharma</h2>
+    <p><strong>Roll Number:</strong> 2610990392</p>
+    <p><strong>Course:</strong> B.E. CSE</p>
+    <p><strong>University:</strong> Chitkara University</p>
+    <h3>Skills</h3>
+    <ul class="skills">
+      <li>HTML5</li>
+      <li>C Programming</li>
+      <li>CSS</li>
+    </ul>
+    <h3>Contact Information</h3>
+    <input type="email" value="student@example.com" readonly>
+    <p><a href="https://www.chitkara.edu.in" target="_blank">University Website</a></p>
+  </section>
+ 
+  <section class="demo">
+    <h2>Specificity</h2>
+    <p>Element selector: blue (lowest specificity).</p>
+    <p class="highlight">Class selector: red (beats the element selector).</p>
+    <p id="special" class="highlight">ID selector: purple (beats class and element).</p>
+ 
+    <h2>Inheritance</h2>
+    <div class="details">
+      This text inherits color and font from the div.
+      <ul>
+        <li>List item inherits the same color and font.</li>
+        <li class="own">This item overrides the inherited color.</li>
+      </ul>
+    </div>
+ 
+    <h2>Selectors Used</h2>
+    <table>
+      <tr><th>Type</th><th>Example</th></tr>
+      <tr><td>Element</td><td>body, h1, p</td></tr>
+      <tr><td>Class</td><td>.profile, .highlight</td></tr>
+      <tr><td>ID</td><td>#student-name, #special</td></tr>
+      <tr><td>Attribute</td><td>input[type="email"], a[href^="https"]</td></tr>
+      <tr><td>Combined</td><td>.profile p, .skills &gt; li, img.photo, h2, h3</td></tr>
+    </table>
+  </section>
+</main>
+<footer>
+  <p>&copy; 2026 Student Profile | IWT Practical</p>
+</footer>
+</body>
+</html>

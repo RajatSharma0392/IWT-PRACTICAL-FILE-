@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Registration with Validation</title>
+<style>
+  body { font-family: Arial, sans-serif; background: #f4f6f9; margin: 0; padding: 20px; }
+  h1 { background: #172554; color: white; text-align: center; padding: 25px;
+       border-radius: 10px; margin: 0 0 20px; font-size: 30px; }
+  form { background: white; padding: 25px; border-radius: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+  .grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 18px; }
+  .wide { grid-column: span 3; }
+  label { display: block; font-weight: bold; margin-bottom: 5px; }
+  input[type="text"], input[type="email"], input[type="tel"], input[type="password"],
+  input[type="number"], input[type="date"], input[type="url"], select, textarea {
+    width: 100%; padding: 9px; border: 1px solid #94a3b8; border-radius: 5px;
+    box-sizing: border-box; font-size: 15px; }
+  input:not([type="date"]):not([type="radio"]):not([type="checkbox"]):invalid:not(:placeholder-shown) { border-color: #dc2626; }
+  input:not([type="date"]):not([type="radio"]):not([type="checkbox"]):valid:not(:placeholder-shown) { border-color: #16a34a; }
+  .inline label { display: inline; font-weight: normal; margin-right: 12px; }
+  .buttons { text-align: center; margin-top: 20px; }
+  button, input[type="reset"] { padding: 10px 28px; border: none; border-radius: 5px;
+    font-size: 15px; cursor: pointer; margin: 0 6px; background: #1e3a8a; color: white; }
+  input[type="reset"] { background: #64748b; }
+</style>
+</head>
+<body>
+<h1>Student Registration Portal</h1>
+<form action="#" method="post">
+  <div class="grid">
+    <div>
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" required minlength="3" maxlength="40"
+             pattern="[A-Za-z ]+" title="Only letters and spaces (3 to 40 characters)"
+             placeholder="Enter your full name" autofocus>
+    </div>
+    <div>
+      <label for="roll">Roll Number:</label>
+      <input type="text" id="roll" name="roll" required pattern="[0-9]{10}"
+             title="Enter a 10-digit roll number" placeholder="2610990392">
+    </div>
+    <div>
+      <label for="email">E-mail:</label>
+      <input type="email" id="email" name="email" required placeholder="name@example.com">
+    </div>
+    <div>
+      <label for="phone">Mobile Number:</label>
+      <input type="tel" id="phone" name="phone" required pattern="[6-9][0-9]{9}"
+             title="10-digit mobile number starting with 6, 7, 8 or 9" placeholder="9876543210">
+    </div>
+    <div>
+      <label for="pwd">Password:</label>
+      <input type="password" id="pwd" name="pwd" required minlength="8" maxlength="16"
+             title="Password must be 8 to 16 characters" placeholder="8 to 16 characters">
+    </div>
+    <div>
+      <label for="age">Age:</label>
+      <input type="number" id="age" name="age" required min="16" max="30" step="1" placeholder="16 to 30">
+    </div>
+    <div>
+      <label for="dob">Date of Birth:</label>
+      <input type="date" id="dob" name="dob" required min="1996-01-01" max="2010-12-31">
+    </div>
+    <div>
+      <label for="web">Personal Website (optional):</label>
+      <input type="url" id="web" name="web" placeholder="https://example.com">
+    </div>
+    <div>
+      <label for="course">Course:</label>
+      <select id="course" name="course" required>
+        <option value="">-- Select Course --</option>
+        <option value="cse">B.E. Computer Science &amp; Engineering</option>
+        <option value="ece">B.E. Electronics &amp; Communication</option>
+      </select>
+    </div>
+    <div class="wide inline">
+      <label>Gender:</label>
+      <input type="radio" id="male" name="gender" value="Male" required>
+      <label for="male">Male</label>
+      <input type="radio" id="female" name="gender" value="Female">
+      <label for="female">Female</label>
+      <input type="radio" id="other" name="gender" value="Other">
+      <label for="other">Other</label>
+    </div>
+    <div class="wide">
+      <label for="address">Address:</label>
+      <textarea id="address" name="address" rows="3" required minlength="10" maxlength="200"
+                placeholder="Minimum 10 characters"></textarea>
+    </div>
+    <div class="wide inline">
+      <input type="checkbox" id="agree" name="agree" required>
+      <label for="agree">I confirm that the details given above are correct.</label>
+    </div>
+  </div>
+  <div class="buttons">
+    <button type="submit">Register</button>
+    <input type="reset" value="Clear Form">
+  </div>
+</form>
+</body>
+</html>

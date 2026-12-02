@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Campus Cafe - Food Menu</title>
+<style>
+  * { box-sizing: border-box; }
+ 
+  body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f9;
+      margin: 0;
+      padding: 20px;
+  }
+ 
+  /* Header: flex row, items at both ends and centred vertically */
+  header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 30px;
+      background-color: #172554;
+      color: white;
+      border-radius: 10px;
+  }
+  header h1 { margin: 0; font-size: 28px; }
+  header p  { margin: 0; color: #cbd5e1; }
+ 
+  /* Navigation: flex row with equal spacing */
+  nav {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+      margin: 15px 0;
+  }
+  nav a {
+      padding: 8px 22px;
+      background-color: #1e3a8a;
+      color: white;
+      text-decoration: none;
+      border-radius: 20px;
+      font-weight: bold;
+  }
+ 
+  /* Menu container: wrapping flex row */
+  .menu {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 20px;
+  }
+ 
+  /* Each item can grow, shrink and has a base width of 250px */
+  .item {
+      flex: 1 1 250px;
+      display: flex;
+      flex-direction: column;          /* content stacked vertically */
+      justify-content: space-between;
+      background-color: white;
+      padding: 18px;
+      border-radius: 10px;
+      border-top: 6px solid #1e3a8a;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  }
+  .item.veg    { border-top-color: #15803d; }
+  .item.nonveg { border-top-color: #b91c1c; }
+  .item h3 { margin: 0 0 6px 0; color: #172554; }
+  .item p  { margin: 0 0 15px 0; color: #475569; line-height: 1.4; }
+ 
+  /* Price and button on one line */
+  .bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+  }
+  .price { font-size: 20px; font-weight: bold; color: #15803d; }
+  .bottom button {
+      padding: 8px 18px;
+      border: none;
+      border-radius: 5px;
+      background-color: #1e3a8a;
+      color: white;
+      cursor: pointer;
+  }
+ 
+  footer {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+      padding: 15px 30px;
+      background-color: #172554;
+      color: white;
+      border-radius: 10px;
+  }
+  footer p { margin: 0; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Campus Cafe - Food Menu</h1>
+    <p>Fresh food at student-friendly prices</p>
+  </div>
+  <p>Open: 8 AM - 8 PM</p>
+</header>
+ 
+<nav>
+  <a href="#">All</a>
+  <a href="#">Breakfast</a>
+  <a href="#">Snacks</a>
+  <a href="#">Meals</a>
+  <a href="#">Beverages</a>
+</nav>
+ 
+<main class="menu">
+  <div class="item veg">
+    <div><h3>Veg Sandwich</h3><p>Grilled bread with fresh vegetables and cheese.</p></div>
+    <div class="bottom"><span class="price">Rs. 60</span><button>Add</button></div>
+  </div>
+  <div class="item veg">
+    <div><h3>Aloo Paratha</h3><p>Stuffed paratha served with curd and pickle.</p></div>
+    <div class="bottom"><span class="price">Rs. 50</span><button>Add</button></div>
+  </div>
+  <div class="item veg">
+    <div><h3>Masala Dosa</h3><p>Crispy dosa with potato filling, chutney and sambar.</p></div>
+    <div class="bottom"><span class="price">Rs. 80</span><button>Add</button></div>
+  </div>
+  <div class="item nonveg">
+    <div><h3>Chicken Burger</h3><p>Juicy chicken patty with lettuce and special sauce.</p></div>
+    <div class="bottom"><span class="price">Rs. 110</span><button>Add</button></div>
+  </div>
+  <div class="item veg">
+    <div><h3>Veg Fried Rice</h3><p>Rice tossed with seasonal vegetables and spices.</p></div>
+    <div class="bottom"><span class="price">Rs. 90</span><button>Add</button></div>
+  </div>
+  <div class="item nonveg">
+    <div><h3>Egg Roll</h3><p>Soft roll filled with egg, onion and mint chutney.</p></div>
+    <div class="bottom"><span class="price">Rs. 70</span><button>Add</button></div>
+  </div>
+  <div class="item veg">
+    <div><h3>Cold Coffee</h3><p>Chilled coffee blended with milk and ice cream.</p></div>
+    <div class="bottom"><span class="price">Rs. 65</span><button>Add</button></div>
+  </div>
+  <div class="item veg">
+    <div><h3>Fresh Lime Soda</h3><p>Refreshing lime drink, sweet or salted.</p></div>
+    <div class="bottom"><span class="price">Rs. 30</span><button>Add</button></div>
+  </div>
+</main>
+ 
+<footer>
+  <p>&copy; 2026 Campus Cafe | Page by Rajat Sharma (2610990392)</p>
+  <p>Green border: Vegetarian | Red border: Non-vegetarian</p>
+</footer>
+</body>
+</html>

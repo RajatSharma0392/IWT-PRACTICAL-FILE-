@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Campus Store - Product Cards</title>
+<style>
+  /* box-sizing: width and height now include padding and border */
+  * { box-sizing: border-box; }
+ 
+  body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f9;
+      margin: 0;
+      padding: 20px;
+  }
+ 
+  h1 {
+      background-color: #172554;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin: 0 0 20px 0;
+      border-radius: 10px;
+  }
+ 
+  h2 { color: #172554; margin: 25px 0 12px 0; }
+ 
+  /* Row of cards */
+  .card-row { display: flex; gap: 20px; }
+ 
+  /* Card: width, height, margin, padding, border and background */
+  .card {
+      width: 32%;
+      min-height: 320px;
+      margin: 0 auto 20px auto;
+      padding: 20px;
+      border: 2px solid #1e3a8a;
+      border-radius: 10px;
+      background-color: #ffffff;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  }
+ 
+  .card .image {
+      height: 110px;
+      margin-bottom: 15px;
+      padding-top: 40px;
+      border-radius: 6px;
+      background-color: #dbeafe;
+      color: #172554;
+      font-weight: bold;
+      text-align: center;
+  }
+ 
+  .card h3 { margin: 0 0 8px 0; color: #1e3a8a; }
+  .card p { margin: 0 0 12px 0; line-height: 1.4; }
+  .price { font-size: 20px; font-weight: bold; color: #15803d; }
+ 
+  .card a {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 8px 18px;
+      border: 2px solid #1e3a8a;
+      border-radius: 5px;
+      background-color: #1e3a8a;
+      color: white;
+      text-decoration: none;
+  }
+ 
+  /* Different background and border for each card */
+  .card.books    { border-color: #1e3a8a; }
+  .card.stat     { border-color: #15803d; background-color: #f0fdf4; }
+  .card.stat .image { background-color: #bbf7d0; }
+  .card.service  { border-color: #b45309; background-color: #fffbeb; border-style: dashed; }
+  .card.service .image { background-color: #fde68a; }
+ 
+  /* box-sizing demonstration: same width, padding and border */
+  .demo { display: flex; gap: 20px; align-items: flex-start; flex-wrap: wrap; }
+  .box {
+      width: 300px;
+      padding: 20px;
+      border: 8px solid #172554;
+      margin: 10px;
+      background-color: #dbeafe;
+      text-align: center;
+  }
+  .content-box { box-sizing: content-box; }  /* total width = 300 + 40 + 16 = 356px */
+  .border-box  { box-sizing: border-box; }   /* total width = 300px */
+  .margin-box  { box-sizing: border-box; margin: 40px 10px 10px 10px; background-color: #fef3c7; } /* extra outer space */
+ 
+  footer {
+      margin-top: 20px;
+      padding: 15px;
+      background-color: #172554;
+      color: white;
+      text-align: center;
+      border-radius: 10px;
+  }
+</style>
+</head>
+<body>
+<h1>Campus Store - Products and Services</h1>
+ 
+<h2>Product / Service Cards</h2>
+<div class="card-row">
+  <div class="card books">
+    <div class="image">Book</div>
+    <h3>Web Technologies Textbook</h3>
+    <p>Complete reference for HTML5, CSS3 and Bootstrap with practice questions.</p>
+    <span class="price">Rs. 450</span><br>
+    <a href="#">Buy Now</a>
+  </div>
+  <div class="card stat">
+    <div class="image">Stationery</div>
+    <h3>Practical File Kit</h3>
+    <p>Ruled sheets, index pages, cover page and a durable file folder.</p>
+    <span class="price">Rs. 120</span><br>
+    <a href="#">Buy Now</a>
+  </div>
+  <div class="card service">
+    <div class="image">Service</div>
+    <h3>Printing Service</h3>
+    <p>Fast black and white or colour printing and binding at the campus store.</p>
+    <span class="price">Rs. 2 / page</span><br>
+    <a href="#">Order Now</a>
+  </div>
+</div>
+ 
+<h2>box-sizing: content-box and border-box</h2>
+<div class="demo">
+  <div class="box content-box">content-box<br>width 300px + padding + border = 356px</div>
+  <div class="box border-box">border-box<br>width 300px including padding and border</div>
+  <div class="box margin-box">margin<br>40px of outer space above this box</div>
+</div>
+ 
+<footer>
+  <p>&copy; 2026 Campus Store | Page by Rajat Sharma (2610990392)</p>
+</footer>
+</body>
+</html>

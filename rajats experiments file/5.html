@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Annual Tech Fest 2026</title>
+<style>
+  body { font-family: Arial, sans-serif; background: #f4f6f9; margin: 0; padding: 20px; }
+  header { background: #172554; color: white; text-align: center; padding: 25px; border-radius: 10px; }
+  header h1 { margin: 0 0 8px; }
+  header p { margin: 0; color: #cbd5e1; }
+  section { background: white; padding: 20px; border-radius: 8px; margin-top: 20px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+  h2 { color: #172554; margin-top: 0; border-bottom: 2px solid #dbeafe; padding-bottom: 6px; }
+  .banner { width: 100%; height: 260px; object-fit: cover; border-radius: 8px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
+  figure { margin: 0; }
+  figure img { width: 100%; height: 180px; object-fit: cover; border-radius: 8px; }
+  figcaption { text-align: center; font-size: 14px; margin-top: 6px; }
+  audio, video { width: 100%; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { border: 1px solid #94a3b8; padding: 8px; text-align: left; }
+  th { background: #1e3a8a; color: white; }
+  footer { background: #172554; color: white; text-align: center; padding: 15px;
+           border-radius: 10px; margin-top: 20px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Annual Tech Fest 2026</h1>
+  <p>Date: 15 November 2026 | Venue: Main Auditorium</p>
+</header>
+<main>
+  <section>
+    <h2>Event Banner</h2>
+    <img class="banner" src="banner.jpg" alt="Tech Fest 2026 banner">
+  </section>
+  <div class="two">
+    <section>
+      <h2>About the Event</h2>
+      <p>
+        The Tech Fest brings together students for coding contests,
+        project exhibitions, workshops and cultural programmes.
+      </p>
+    </section>
+    <section>
+      <h2>Event Schedule</h2>
+      <table>
+        <tr><th>Time</th><th>Activity</th></tr>
+        <tr><td>10:00 AM</td><td>Inauguration</td></tr>
+        <tr><td>11:00 AM</td><td>Coding Contest</td></tr>
+        <tr><td>02:00 PM</td><td>Project Exhibition</td></tr>
+        <tr><td>05:00 PM</td><td>Cultural Programme</td></tr>
+      </table>
+    </section>
+  </div>
+  <section>
+    <h2>Photo Gallery</h2>
+    <div class="gallery">
+      <figure>
+        <img src="gallery1.jpg" alt="Students presenting a project">
+        <figcaption>Fig. 1: Project exhibition of last year</figcaption>
+      </figure>
+      <figure>
+        <img src="gallery2.jpg" alt="Students taking part in a coding contest">
+        <figcaption>Fig. 2: Coding contest</figcaption>
+      </figure>
+      <figure>
+        <img src="gallery3.jpg" alt="Cultural performance on the stage">
+        <figcaption>Fig. 3: Cultural night</figcaption>
+      </figure>
+    </div>
+  </section>
+  <div class="two">
+    <section>
+      <h2>Event Theme Song</h2>
+      <audio controls loop>
+        <!-- Extra formats are optional; the browser plays the first one it supports -->
+        <source src="theme.mp3" type="audio/mpeg">
+        <source src="media/theme.ogg" type="audio/ogg">
+        Your browser does not support the audio element.
+      </audio>
+    </section>
+    <section>
+      <h2>Last Year Highlights</h2>
+      <video controls poster="media/poster.jpg">
+        <source src="highlights.mp4" type="video/mp4">
+        <source src="highlights.webm" type="video/webm">
+        Your browser does not support the video element.
+      </video>
+    </section>
+  </div>
+</main>
+<footer>
+  <p>&copy; 2026 Student Activity Council | Page by Rajat Sharma (2610990392)</p>
+</footer>
+</body>
+</html>

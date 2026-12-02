@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Department of Computer Science &amp; Engineering</title>
+<style>
+  body { font-family: Arial, sans-serif; background: #f4f6f9; margin: 0; padding: 20px; }
+  header { background: #172554; color: white; padding: 30px; border-radius: 10px; text-align: center; }
+  header h1 { margin: 0 0 8px; }
+  header p { margin: 0; color: #cbd5e1; }
+  nav { display: flex; justify-content: center; gap: 40px; background: #1e3a8a; padding: 12px;
+        border-radius: 8px; margin: 15px 0; }
+  nav a { color: white; text-decoration: none; font-weight: bold; }
+  nav a:hover { text-decoration: underline; }
+  .layout { display: grid; grid-template-columns: 3fr 1fr; gap: 20px; }
+  aside { align-self: start; }
+  section, aside { background: white; padding: 20px; border-radius: 8px; margin-bottom: 20px;
+                   box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+  h2 { color: #172554; margin-top: 0; border-bottom: 2px solid #dbeafe; padding-bottom: 6px; }
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
+  article { background: #eff6ff; padding: 15px; border-radius: 8px; border-left: 5px solid #1e3a8a; }
+  article h3 { margin-top: 0; color: #1e3a8a; }
+  footer { background: #172554; color: white; padding: 15px 30px; border-radius: 10px;
+           display: flex; justify-content: space-between; }
+  footer a { color: #bfdbfe; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Department of Computer Science &amp; Engineering</h1>
+  <p>Chitkara University Institute of Engineering and Technology</p>
+</header>
+<nav>
+  <a href="#about">About</a>
+  <a href="#programmes">Programmes</a>
+  <a href="#news">News</a>
+  <a href="#contact">Contact</a>
+</nav>
+<div class="layout">
+  <main>
+    <section id="about">
+      <h2>About the Department</h2>
+      <p>
+        The department offers industry-oriented education in computing,
+        with well-equipped laboratories and experienced faculty members.
+        Students learn programming, web technologies, data structures,
+        databases and cyber security through lectures, labs and projects.
+      </p>
+    </section>
+    <section id="programmes">
+      <h2>Programmes Offered</h2>
+      <div class="cards">
+        <article>
+          <h3>B.E. (CSE)</h3>
+          <p>Four-year undergraduate programme in Computer Science &amp; Engineering.</p>
+        </article>
+        <article>
+          <h3>M.E. (CSE)</h3>
+          <p>Postgraduate programme focused on advanced computing and research.</p>
+        </article>
+        <article>
+          <h3>Ph.D.</h3>
+          <p>Doctoral research in the areas of computing and information technology.</p>
+        </article>
+      </div>
+    </section>
+    <section id="news">
+      <h2>Latest News</h2>
+      <div class="cards">
+        <article>
+          <h3>Web Technologies Workshop</h3>
+          <p>A hands-on workshop on HTML5, CSS3 and Bootstrap was held for first-year students.</p>
+        </article>
+        <article>
+          <h3>Hackathon Announced</h3>
+          <p>Registrations are open for the annual department hackathon.</p>
+        </article>
+        <article>
+          <h3>Guest Lecture</h3>
+          <p>An industry expert spoke on careers in cyber security and cloud computing.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <aside>
+    <h2>Quick Links</h2>
+    <ul>
+      <li><a href="https://www.chitkara.edu.in" target="_blank">University Website</a></li>
+      <li><a href="#news">Notices</a></li>
+      <li><a href="#programmes">Admissions</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ul>
+  </aside>
+</div>
+<footer id="contact">
+  <p>&copy; 2026 Department of Computer Science &amp; Engineering</p>
+  <p>E-mail: <a href="mailto:cse@example.com">cse@example.com</a></p>
+</footer>
+</body>
+</html>

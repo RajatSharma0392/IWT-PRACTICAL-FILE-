@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Course Information - Introduction to Web Technologies</title>
+<style>
+  body { font-family: Arial, sans-serif; background: #f4f6f9; margin: 0; padding: 20px; }
+  h1 { background: #172554; color: white; text-align: center; padding: 25px;
+       border-radius: 10px; margin: 0 0 15px; font-size: 30px; }
+  nav ul { display: flex; justify-content: center; gap: 40px; list-style: none; margin: 0 0 20px;
+           padding: 12px; background: #1e3a8a; border-radius: 8px; }
+  nav a { color: white; text-decoration: none; font-weight: bold; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px; }
+  section { background: white; padding: 20px; border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1); margin-bottom: 20px; }
+  .grid section { margin-bottom: 0; }
+  h2 { color: #172554; margin-top: 0; border-bottom: 2px solid #dbeafe; padding-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; }
+  th { background: #1e3a8a; color: white; }
+  th, td { border: 1px solid #94a3b8; padding: 8px; text-align: left; }
+  tbody tr:nth-child(even) { background: #eff6ff; }
+  caption { font-weight: bold; margin-bottom: 6px; text-align: left; }
+  dt { font-weight: bold; margin-top: 8px; }
+</style>
+</head>
+<body id="top">
+<h1>Introduction to Web Technologies (26CSE0106)</h1>
+<nav>
+  <ul>
+    <li><a href="#objectives">Objectives</a></li>
+    <li><a href="#syllabus">Syllabus</a></li>
+    <li><a href="#topics">Lab Topics</a></li>
+    <li><a href="#evaluation">Evaluation</a></li>
+    <li><a href="#resources">Resources</a></li>
+  </ul>
+</nav>
+ 
+<div class="grid">
+  <section id="objectives">
+    <h2>Course Objectives</h2>
+    <ul>
+      <li>Understand Internet architecture, web protocols and DNS.</li>
+      <li>Develop standards-compliant web pages using HTML5.</li>
+      <li>Design responsive interfaces using CSS3 and Bootstrap.</li>
+      <li>Test, debug and deploy websites.</li>
+    </ul>
+  </section>
+  <section id="syllabus">
+    <h2>Syllabus (Nested List)</h2>
+    <ol>
+      <li>Web Fundamentals
+        <ul>
+          <li>Client-Server Architecture</li>
+          <li>HTTP and HTTPS</li>
+          <li>DNS and Web Hosting</li>
+        </ul>
+      </li>
+      <li>HTML5
+        <ol type="a">
+          <li>Document structure and text elements</li>
+          <li>Semantic elements</li>
+          <li>Forms and validation</li>
+        </ol>
+      </li>
+      <li>CSS3 and Bootstrap</li>
+      <li>Testing and Deployment</li>
+    </ol>
+  </section>
+</div>
+ 
+<section id="topics">
+  <h2>Lab Topics (Table)</h2>
+  <table>
+    <caption>Lab Plan</caption>
+    <thead>
+      <tr><th>Lab No.</th><th>Experiment</th><th>CO</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>1-2</td><td>Client-Server and HTTP</td><td>CO1</td></tr>
+      <tr><td>3-4</td><td>Basic HTML5 page</td><td>CO2</td></tr>
+      <tr><td>5-6</td><td>Semantic HTML5 elements</td><td>CO2</td></tr>
+      <tr><td>7-8</td><td>Lists, tables and links</td><td>CO2</td></tr>
+      <tr><td>9-10</td><td>Images, audio and video</td><td>CO3</td></tr>
+      <tr><td>11-12</td><td>Forms and validation</td><td>CO3</td></tr>
+    </tbody>
+  </table>
+</section>
+ 
+<div class="grid">
+  <section id="evaluation">
+    <h2>Evaluation</h2>
+    <table>
+      <tr><th rowspan="2">Component</th><th colspan="2">Details</th></tr>
+      <tr><th>Weightage</th><th>Marks</th></tr>
+      <tr><td>CAT1 - CAT5 (each)</td><td>25%</td><td>25</td></tr>
+      <tr><td colspan="3">Best four of five assessments are considered.</td></tr>
+    </table>
+  </section>
+  <section id="resources">
+    <h2>Resources</h2>
+    <dl>
+      <dt>MDN Web Docs</dt>
+      <dd><a href="https://developer.mozilla.org/en-US/docs/Web" target="_blank">developer.mozilla.org</a></dd>
+      <dt>HTML Validator</dt>
+      <dd><a href="https://validator.w3.org" target="_blank">validator.w3.org</a></dd>
+    </dl>
+    <p><a href="#top">Back to top</a></p>
+  </section>
+</div>
+</body>
+</html>
